@@ -19,7 +19,7 @@
     "@openbot/provider-sdk": "0.0.0",
     "@openbot/windows-secret-acl": "0.0.0",
     "write-file-atomic": "^8.0.0",
-    "ws": "8.21.3"
+    "ws": "8.23.2"
   },
   "devDependencies": {
     "@openbot/provider-coder": "0.0.0",
